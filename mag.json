@@ -2,8 +2,8 @@
   "fecha": "01/12/2026",
   "provisorio": false,
   "inmag": 3938.478,
-  "igmag": 3571.62,
-  "totalCabezas": 10458,
+  "igmag": 3573.979,
+  "totalCabezas": 10492,
   "categorias": [
     {
       "cat": "NOVILLOS Mest.EyB 431/460",
@@ -58,8 +58,8 @@
       "cat": "NOVILLITOS EyB M. 300/390",
       "min": 3500,
       "max": 4900,
-      "prom": 4517.122,
-      "cabezas": 1177
+      "prom": 4520.297,
+      "cabezas": 1208
     },
     {
       "cat": "NOVILLITOS EyB P. 391/430",
@@ -86,8 +86,8 @@
       "cat": "VAQUILLONAS EyB P.391/430",
       "min": 2500,
       "max": 4200,
-      "prom": 3571.354,
-      "cabezas": 476
+      "prom": 3569.137,
+      "cabezas": 478
     },
     {
       "cat": "VAQUILLONAS Regulares",
@@ -142,8 +142,8 @@
       "cat": "MEJ EyB",
       "min": 3300,
       "max": 4500,
-      "prom": 3911.803,
-      "cabezas": 185
+      "prom": 3910.521,
+      "cabezas": 186
     },
     {
       "cat": "MEJ Regulares",
