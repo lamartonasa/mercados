@@ -537,13 +537,25 @@
   {
     "fecha": "2026-12-01",
     "cabezas": 10626,
-    "importe": 16196987600,
+    "importe": 16196543600,
     "indice": 4002.813
   },
   {
     "fecha": "2026-12-02",
     "cabezas": 3821,
-    "importe": 5780714600,
+    "importe": 5837460800,
     "indice": 3827.717
+  },
+  {
+    "fecha": "2026-12-03",
+    "cabezas": 30,
+    "importe": null,
+    "indice": null
+  },
+  {
+    "fecha": "2026-12-04",
+    "cabezas": 6015,
+    "importe": 8768772550,
+    "indice": 3919.093
   }
 ]
