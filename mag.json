@@ -1,156 +1,156 @@
 {
-  "fecha": "02/12/2026",
+  "fecha": "04/12/2026",
   "provisorio": false,
-  "inmag": 3773.609,
-  "igmag": 3448.334,
-  "totalCabezas": 3918,
+  "inmag": 3836.55,
+  "igmag": 3426.848,
+  "totalCabezas": 6030,
   "categorias": [
     {
       "cat": "NOVILLOS Mest.EyB 431/460",
-      "min": 3300,
+      "min": 3800,
       "max": 4300,
-      "prom": 3879.244,
-      "cabezas": 181
+      "prom": 4186.805,
+      "cabezas": 135
     },
     {
       "cat": "NOVILLOS Mest.EyB 461/490",
-      "min": 3400,
+      "min": 3250,
       "max": 4300,
-      "prom": 3844.756,
-      "cabezas": 65
+      "prom": 4003.677,
+      "cabezas": 111
     },
     {
       "cat": "NOVILLOS Mest.EyB 491/520",
-      "min": 3400,
+      "min": 4150,
       "max": 4200,
-      "prom": 3818.142,
-      "cabezas": 103
+      "prom": 4121.223,
+      "cabezas": 41
     },
     {
       "cat": "NOVILLOS Mest.EyB + 520",
-      "min": 3000,
-      "max": 4200,
-      "prom": 3664.281,
-      "cabezas": 101
+      "min": 3600,
+      "max": 4000,
+      "prom": 3799.964,
+      "cabezas": 49
     },
     {
       "cat": "NOVILLOS Regulares Liv.",
-      "min": 3200,
-      "max": 3800,
-      "prom": 3313.044,
-      "cabezas": 58
+      "min": 3500,
+      "max": 4300,
+      "prom": 3715.688,
+      "cabezas": 97
     },
     {
       "cat": "NOVILLOS Regulares Pes.",
-      "min": 3600,
-      "max": 4300,
-      "prom": 3920.721,
-      "cabezas": 79
+      "min": 3200,
+      "max": 3800,
+      "prom": 3546.752,
+      "cabezas": 164
     },
     {
       "cat": "NOVILLOS Overos N.",
-      "min": 3500,
+      "min": 3000,
       "max": 3500,
-      "prom": 3500,
-      "cabezas": 7
+      "prom": 3101.01,
+      "cabezas": 12
     },
     {
       "cat": "NOVILLITOS EyB M. 300/390",
-      "min": 3100,
-      "max": 4800,
-      "prom": 4296.181,
-      "cabezas": 367
+      "min": 3000,
+      "max": 5000,
+      "prom": 4381.761,
+      "cabezas": 626
     },
     {
       "cat": "NOVILLITOS EyB P. 391/430",
-      "min": 3900,
-      "max": 4500,
-      "prom": 4306.792,
-      "cabezas": 207
+      "min": 3200,
+      "max": 4640,
+      "prom": 4196.897,
+      "cabezas": 546
     },
     {
       "cat": "NOVILLITOS Regulares",
-      "min": 3000,
-      "max": 4300,
-      "prom": 3505.343,
-      "cabezas": 101
+      "min": 2200,
+      "max": 4000,
+      "prom": 3489.578,
+      "cabezas": 96
     },
     {
       "cat": "VAQUILLONAS EyB M.270/390",
-      "min": 3500,
-      "max": 4800,
-      "prom": 4333.316,
-      "cabezas": 696
+      "min": 3200,
+      "max": 4960,
+      "prom": 4247.685,
+      "cabezas": 882
     },
     {
       "cat": "VAQUILLONAS EyB P.391/430",
-      "min": 3000,
-      "max": 4000,
-      "prom": 3574.24,
-      "cabezas": 265
+      "min": 2800,
+      "max": 4200,
+      "prom": 3685.96,
+      "cabezas": 336
     },
     {
       "cat": "VAQUILLONAS Regulares",
-      "min": 3000,
-      "max": 4000,
-      "prom": 3612.302,
-      "cabezas": 222
+      "min": 2600,
+      "max": 4200,
+      "prom": 3329.542,
+      "cabezas": 447
     },
     {
       "cat": "VACAS Buenas",
-      "min": 2200,
-      "max": 3200,
-      "prom": 2818.271,
-      "cabezas": 320
+      "min": 2300,
+      "max": 3150,
+      "prom": 2826.874,
+      "cabezas": 469
     },
     {
       "cat": "VACAS Regulares",
-      "min": 2150,
-      "max": 3200,
-      "prom": 2620.473,
-      "cabezas": 651
+      "min": 2000,
+      "max": 3500,
+      "prom": 2631.367,
+      "cabezas": 1311
     },
     {
       "cat": "VACAS Conserva Buena",
-      "min": 2000,
+      "min": 1900,
       "max": 2700,
-      "prom": 2474.139,
-      "cabezas": 148
+      "prom": 2483.745,
+      "cabezas": 205
     },
     {
       "cat": "VACAS Conserva Inferior",
-      "min": 1900,
-      "max": 2500,
-      "prom": 2257.434,
-      "cabezas": 92
+      "min": 2000,
+      "max": 2700,
+      "prom": 2338.296,
+      "cabezas": 129
     },
     {
       "cat": "TOROS Buenos",
-      "min": 2700,
-      "max": 3700,
-      "prom": 3189.563,
-      "cabezas": 105
+      "min": 3000,
+      "max": 3680,
+      "prom": 3225.047,
+      "cabezas": 125
     },
     {
       "cat": "TOROS Regulares",
-      "min": 2600,
-      "max": 3500,
-      "prom": 2881.261,
-      "cabezas": 77
+      "min": 2700,
+      "max": 3600,
+      "prom": 3003.666,
+      "cabezas": 82
     },
     {
       "cat": "MEJ EyB",
-      "min": 3000,
-      "max": 4400,
-      "prom": 3884.334,
-      "cabezas": 64
+      "min": 3100,
+      "max": 4300,
+      "prom": 3849.26,
+      "cabezas": 165
     },
     {
       "cat": "MEJ Regulares",
-      "min": 3500,
-      "max": 3500,
-      "prom": 2834.646,
-      "cabezas": 9
+      "min": 4000,
+      "max": 4000,
+      "prom": 4000,
+      "cabezas": 2
     }
   ],
   "fuente": "Mercado Agroganadero (MAG) — Cañuelas"
