@@ -2,8 +2,8 @@
   "fecha": "02/12/2026",
   "provisorio": false,
   "inmag": 3773.609,
-  "igmag": 3452.812,
-  "totalCabezas": 3881,
+  "igmag": 3448.334,
+  "totalCabezas": 3918,
   "categorias": [
     {
       "cat": "NOVILLOS Mest.EyB 431/460",
@@ -100,8 +100,8 @@
       "cat": "VACAS Buenas",
       "min": 2200,
       "max": 3200,
-      "prom": 2787.775,
-      "cabezas": 283
+      "prom": 2818.271,
+      "cabezas": 320
     },
     {
       "cat": "VACAS Regulares",
