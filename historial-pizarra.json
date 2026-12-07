@@ -7137,12 +7137,11 @@
       "bahiaBlanca": {
         "trigo": {
           "pesos": null,
-          "usd": null
+          "usd": 213
         },
         "maiz": {
           "pesos": null,
-          "usd": null,
-          "estimadoUsd": 175
+          "usd": null
         },
         "girasol": {
           "pesos": null,
@@ -7161,7 +7160,7 @@
         },
         "maiz": {
           "pesos": null,
-          "usd": null
+          "usd": 175
         },
         "girasol": {
           "pesos": null,

@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-03",
   "flash": [
     {
       "grano": "Trigo",
@@ -9,15 +9,15 @@
           "filas": [
             {
               "mercado": "Rosario $/t",
-              "posicion": "01/12",
-              "varDir": "down",
-              "precio": "291.390"
+              "posicion": "04/12",
+              "varDir": "up",
+              "precio": "318.600"
             },
             {
               "mercado": "A3 Mercados",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "303.000"
+              "precio": "325.000"
             }
           ]
         },
@@ -26,9 +26,9 @@
           "filas": [
             {
               "mercado": "Rosario Ene US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "210,7"
+              "precio": "216,3"
             }
           ]
         },
@@ -37,9 +37,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "down",
-              "precio": "229"
+              "precio": "226"
             }
           ]
         },
@@ -48,9 +48,9 @@
           "filas": [
             {
               "mercado": "Dic. US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "down",
-              "precio": "207,42"
+              "precio": "204,85"
             }
           ]
         },
@@ -59,9 +59,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "316.824"
+              "precio": "313.163"
             }
           ]
         }
@@ -75,15 +75,15 @@
           "filas": [
             {
               "mercado": "Rosario $/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "272.200"
+              "precio": "288.000"
             },
             {
               "mercado": "A3 Mercados",
-              "posicion": "01/12",
-              "varDir": "down",
-              "precio": "279.000"
+              "posicion": "04/12",
+              "varDir": "up",
+              "precio": "295.000"
             }
           ]
         },
@@ -92,9 +92,9 @@
           "filas": [
             {
               "mercado": "Rosario Ene US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "181"
+              "precio": "187,5"
             }
           ]
         },
@@ -103,9 +103,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "200"
+              "precio": "201"
             }
           ]
         },
@@ -114,9 +114,9 @@
           "filas": [
             {
               "mercado": "Dic. US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "175,58"
+              "precio": "174,99"
             }
           ]
         },
@@ -125,9 +125,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "272.604"
+              "precio": "274.701"
             }
           ]
         }
@@ -141,15 +141,15 @@
           "filas": [
             {
               "mercado": "Rosario $/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "570.000"
+              "precio": "575.000"
             },
             {
               "mercado": "A3 Mercados",
-              "posicion": "01/12",
-              "varDir": "up",
-              "precio": "580.000"
+              "posicion": "04/12",
+              "varDir": "down",
+              "precio": "577.000"
             }
           ]
         },
@@ -158,9 +158,9 @@
           "filas": [
             {
               "mercado": "Rosario Ene US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "360,9"
+              "precio": "359"
             }
           ]
         },
@@ -169,9 +169,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "494"
+              "precio": "488"
             }
           ]
         },
@@ -180,9 +180,9 @@
           "filas": [
             {
               "mercado": "Ene. US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "467,02"
+              "precio": "462,25"
             }
           ]
         },
@@ -191,9 +191,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "596.681"
+              "precio": "585.317"
             }
           ]
         }
@@ -213,9 +213,9 @@
             },
             {
               "mercado": "Disponible US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "down",
-              "precio": "740.000"
+              "precio": "720.000"
             }
           ]
         },
@@ -235,9 +235,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "575"
+              "precio": "581"
             }
           ]
         },
@@ -246,9 +246,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "01/12",
+              "posicion": "04/12",
               "varDir": "up",
-              "precio": "643.393"
+              "precio": "646.605"
             }
           ]
         }
@@ -256,7 +256,7 @@
     }
   ],
   "dolar": {
-    "compra": 1608,
-    "venta": 1617
+    "compra": 1612,
+    "venta": 1621
   }
 }
