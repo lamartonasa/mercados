@@ -91,10 +91,10 @@
     },
     {
       "cat": "VAQUILLONAS Regulares",
-      "min": 2600,
+      "min": 2000,
       "max": 4200,
-      "prom": 3329.542,
-      "cabezas": 447
+      "prom": 3253.682,
+      "cabezas": 482
     },
     {
       "cat": "VACAS Buenas",
@@ -107,8 +107,8 @@
       "cat": "VACAS Regulares",
       "min": 2000,
       "max": 3500,
-      "prom": 2631.367,
-      "cabezas": 1311
+      "prom": 2642.112,
+      "cabezas": 1276
     },
     {
       "cat": "VACAS Conserva Buena",
