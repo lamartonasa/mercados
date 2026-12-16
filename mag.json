@@ -2,8 +2,8 @@
   "fecha": "15/12/2026",
   "provisorio": false,
   "inmag": 3981.645,
-  "igmag": 3624.978,
-  "totalCabezas": 6275,
+  "igmag": 3624.557,
+  "totalCabezas": 6276,
   "categorias": [
     {
       "cat": "NOVILLOS Mest.EyB 431/460",
@@ -79,7 +79,7 @@
       "cat": "VAQUILLONAS EyB M.270/390",
       "min": 2500,
       "max": 5160,
-      "prom": 4367.141,
+      "prom": 4366.749,
       "cabezas": 1511
     },
     {
@@ -100,8 +100,8 @@
       "cat": "VACAS Buenas",
       "min": 2000,
       "max": 3600,
-      "prom": 3009.816,
-      "cabezas": 567
+      "prom": 3007.863,
+      "cabezas": 568
     },
     {
       "cat": "VACAS Regulares",
