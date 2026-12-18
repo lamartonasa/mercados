@@ -2,7 +2,7 @@
   "fecha": "16/12/2026",
   "provisorio": false,
   "inmag": 3755.341,
-  "igmag": 3512.297,
+  "igmag": 3511.824,
   "totalCabezas": 8903,
   "categorias": [
     {
@@ -58,8 +58,8 @@
       "cat": "NOVILLITOS EyB M. 300/390",
       "min": 3600,
       "max": 5100,
-      "prom": 4489.639,
-      "cabezas": 759
+      "prom": 4489.595,
+      "cabezas": 760
     },
     {
       "cat": "NOVILLITOS EyB P. 391/430",
@@ -79,8 +79,8 @@
       "cat": "VAQUILLONAS EyB M.270/390",
       "min": 2100,
       "max": 5100,
-      "prom": 4243.57,
-      "cabezas": 2198
+      "prom": 4243.485,
+      "cabezas": 2197
     },
     {
       "cat": "VAQUILLONAS EyB P.391/430",
@@ -100,7 +100,7 @@
       "cat": "VACAS Buenas",
       "min": 1700,
       "max": 3600,
-      "prom": 2897.889,
+      "prom": 2893.743,
       "cabezas": 830
     },
     {
