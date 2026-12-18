@@ -1,26 +1,26 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "fuente": "Cámara Arbitral de Cereales — Bolsa de Cereales de Buenos Aires",
   "automatica": true,
   "precios": {
     "rosario": {
       "trigo": {
-        "pesos": 330000,
-        "usd": 205.1
+        "pesos": 322000,
+        "usd": 200
       },
       "maiz": {
-        "pesos": 290000,
-        "usd": 180.24
+        "pesos": 289800,
+        "usd": 180
       },
       "girasol": {
         "pesos": null,
         "usd": null,
-        "estimadoPesos": 619465,
+        "estimadoPesos": 619850,
         "estimadoUsd": 385
       },
       "soja": {
-        "pesos": 555000,
-        "usd": 344.93
+        "pesos": 560000,
+        "usd": 347.83
       }
     },
     "bahiaBlanca": {
@@ -44,7 +44,7 @@
     "quequen": {
       "trigo": {
         "pesos": null,
-        "usd": null
+        "usd": 210
       },
       "maiz": {
         "pesos": null,
@@ -52,7 +52,7 @@
       },
       "girasol": {
         "pesos": null,
-        "usd": 370
+        "usd": null
       },
       "soja": {
         "pesos": null,
