@@ -591,7 +591,19 @@
   {
     "fecha": "2026-12-16",
     "cabezas": 8933,
-    "importe": 13429640250,
+    "importe": 13497132250,
+    "indice": 3903.274
+  },
+  {
+    "fecha": "2026-12-17",
+    "cabezas": 35,
+    "importe": null,
     "indice": null
+  },
+  {
+    "fecha": "2026-12-18",
+    "cabezas": 9333,
+    "importe": 14019916650,
+    "indice": 3924.437
   }
 ]
