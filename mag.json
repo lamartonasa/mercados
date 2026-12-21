@@ -2,7 +2,7 @@
   "fecha": "18/12/2026",
   "provisorio": false,
   "inmag": 3846.78,
-  "igmag": 3574.781,
+  "igmag": 3545.398,
   "totalCabezas": 9366,
   "categorias": [
     {
@@ -85,8 +85,8 @@
     {
       "cat": "VAQUILLONAS EyB P.391/430",
       "min": 2800,
-      "max": 31000,
-      "prom": 4299.898,
+      "max": 4100,
+      "prom": 3516.767,
       "cabezas": 344
     },
     {
@@ -121,8 +121,8 @@
       "cat": "VACAS Conserva Inferior",
       "min": 1700,
       "max": 2500,
-      "prom": 2098.766,
-      "cabezas": 348
+      "prom": 2098.082,
+      "cabezas": 349
     },
     {
       "cat": "TOROS Buenos",
@@ -142,8 +142,8 @@
       "cat": "MEJ EyB",
       "min": 3800,
       "max": 4400,
-      "prom": 4012.983,
-      "cabezas": 208
+      "prom": 4019.557,
+      "cabezas": 207
     },
     {
       "cat": "MEJ Regulares",
