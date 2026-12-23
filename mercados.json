@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-22",
   "flash": [
     {
       "grano": "Trigo",
@@ -9,15 +9,15 @@
           "filas": [
             {
               "mercado": "Rosario $/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "330.000"
+              "precio": "328.650"
             },
             {
               "mercado": "A3 Mercados",
-              "posicion": "17/12",
-              "varDir": "down",
-              "precio": "330.000"
+              "posicion": "22/12",
+              "varDir": "igual",
+              "precio": "334.000"
             }
           ]
         },
@@ -26,9 +26,9 @@
           "filas": [
             {
               "mercado": "Rosario Ene US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "208,3"
+              "precio": "210"
             }
           ]
         },
@@ -37,9 +37,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "17/12",
-              "varDir": "igual",
-              "precio": "231"
+              "posicion": "22/12",
+              "varDir": "up",
+              "precio": "232"
             }
           ]
         },
@@ -47,10 +47,10 @@
           "titulo": "CBOT",
           "filas": [
             {
-              "mercado": "Dic. US$/t",
-              "posicion": "17/12",
+              "mercado": "Mar. US$/t",
+              "posicion": "22/12",
               "varDir": "down",
-              "precio": "194,29"
+              "precio": "201,18"
             }
           ]
         },
@@ -59,9 +59,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "319.934"
+              "precio": "323.428"
             }
           ]
         }
@@ -75,15 +75,15 @@
           "filas": [
             {
               "mercado": "Rosario $/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "290.000"
+              "precio": "293.000"
             },
             {
               "mercado": "A3 Mercados",
-              "posicion": "17/12",
-              "varDir": "down",
-              "precio": "295.000"
+              "posicion": "22/12",
+              "varDir": "igual",
+              "precio": "296.000"
             }
           ]
         },
@@ -92,9 +92,9 @@
           "filas": [
             {
               "mercado": "Rosario Ene US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "181,5"
+              "precio": "183"
             }
           ]
         },
@@ -103,9 +103,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "201"
+              "precio": "204"
             }
           ]
         },
@@ -113,10 +113,10 @@
           "titulo": "CBOT",
           "filas": [
             {
-              "mercado": "Dic. US$/t",
-              "posicion": "17/12",
+              "mercado": "Mar. US$/t",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "167,41"
+              "precio": "174,3"
             }
           ]
         },
@@ -125,9 +125,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "274.190"
+              "precio": "280.200"
             }
           ]
         }
@@ -141,15 +141,15 @@
           "filas": [
             {
               "mercado": "Rosario $/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "555.000"
+              "precio": "580.000"
             },
             {
               "mercado": "A3 Mercados",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "567.000"
+              "precio": "585.000"
             }
           ]
         },
@@ -158,9 +158,9 @@
           "filas": [
             {
               "mercado": "Rosario Ene US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "347,5"
+              "precio": "354,4"
             }
           ]
         },
@@ -169,9 +169,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "479"
+              "precio": "478"
             }
           ]
         },
@@ -180,9 +180,9 @@
           "filas": [
             {
               "mercado": "Ene. US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "462,8"
+              "precio": "465,74"
             }
           ]
         },
@@ -191,9 +191,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "565.097"
+              "precio": "572.009"
             }
           ]
         }
@@ -206,16 +206,16 @@
           "titulo": "Disponibles",
           "filas": [
             {
-              "mercado": "Rosario $/t",
-              "posicion": "17/12",
+              "mercado": "Cámara-Ros. $/t",
+              "posicion": "",
               "varDir": "igual",
-              "precio": "647.600"
+              "precio": "s/c"
             },
             {
               "mercado": "Disponible US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "down",
-              "precio": "620.000"
+              "precio": "610.000"
             }
           ]
         },
@@ -235,9 +235,9 @@
           "filas": [
             {
               "mercado": "Spot US$/t",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "562"
+              "precio": "542"
             }
           ]
         },
@@ -246,9 +246,9 @@
           "filas": [
             {
               "mercado": "Valor de Mercado",
-              "posicion": "17/12",
+              "posicion": "22/12",
               "varDir": "up",
-              "precio": "596.167"
+              "precio": "597.702"
             }
           ]
         }
@@ -256,7 +256,7 @@
     }
   ],
   "dolar": {
-    "compra": 1610,
-    "venta": 1619
+    "compra": 1619,
+    "venta": 1628
   }
 }
