@@ -1,100 +1,44 @@
 {
-  "fecha": "23/12/2026",
+  "fecha": "28/12/2026",
   "provisorio": false,
-  "inmag": 4056.021,
-  "igmag": 3257.821,
-  "totalCabezas": 553,
+  "inmag": 4400,
+  "igmag": 4238.554,
+  "totalCabezas": 57,
   "categorias": [
     {
-      "cat": "NOVILLOS Mest.EyB 461/490",
-      "min": 4300,
-      "max": 4300,
-      "prom": 4300,
-      "cabezas": 12
-    },
-    {
-      "cat": "NOVILLOS Regulares Liv.",
-      "min": 3500,
-      "max": 4200,
-      "prom": 3761.935,
-      "cabezas": 10
+      "cat": "NOVILLOS Mest.EyB 431/460",
+      "min": 4400,
+      "max": 4400,
+      "prom": 4400,
+      "cabezas": 40
     },
     {
       "cat": "NOVILLITOS EyB M. 300/390",
-      "min": 4200,
-      "max": 4300,
-      "prom": 4247.564,
-      "cabezas": 25
-    },
-    {
-      "cat": "NOVILLITOS EyB P. 391/430",
-      "min": 3000,
-      "max": 4200,
-      "prom": 3340.681,
-      "cabezas": 44
+      "min": 4700,
+      "max": 4700,
+      "prom": 4700,
+      "cabezas": 7
     },
     {
       "cat": "VAQUILLONAS EyB M.270/390",
-      "min": 3000,
-      "max": 4750,
-      "prom": 4279.04,
-      "cabezas": 123
-    },
-    {
-      "cat": "VAQUILLONAS EyB P.391/430",
-      "min": 3800,
-      "max": 4000,
-      "prom": 3837.912,
-      "cabezas": 54
-    },
-    {
-      "cat": "VAQUILLONAS Regulares",
-      "min": 3000,
-      "max": 4550,
-      "prom": 3389.084,
-      "cabezas": 101
+      "min": 4100,
+      "max": 4100,
+      "prom": 4100,
+      "cabezas": 4
     },
     {
       "cat": "VACAS Buenas",
-      "min": 2300,
-      "max": 2700,
-      "prom": 2521.198,
-      "cabezas": 14
+      "min": 3050,
+      "max": 3050,
+      "prom": 3050,
+      "cabezas": 4
     },
     {
-      "cat": "VACAS Regulares",
-      "min": 1950,
-      "max": 3000,
-      "prom": 2309.482,
-      "cabezas": 64
-    },
-    {
-      "cat": "VACAS Conserva Buena",
-      "min": 2100,
-      "max": 2500,
-      "prom": 2307.539,
-      "cabezas": 82
-    },
-    {
-      "cat": "VACAS Conserva Inferior",
-      "min": 2100,
-      "max": 2100,
-      "prom": 2043.303,
-      "cabezas": 8
-    },
-    {
-      "cat": "TOROS Regulares",
-      "min": 3000,
-      "max": 3200,
-      "prom": 2991.055,
-      "cabezas": 15
-    },
-    {
-      "cat": "MEJ EyB",
-      "min": 3000,
-      "max": 3000,
-      "prom": 3000,
-      "cabezas": 1
+      "cat": "TOROS Buenos",
+      "min": 3500,
+      "max": 3500,
+      "prom": 3405.296,
+      "cabezas": 2
     }
   ],
   "fuente": "Mercado Agroganadero (MAG) — Cañuelas"
