@@ -1,82 +1,5 @@
 [
   {
-    "fecha": "2026-08-14",
-    "precios": {
-      "rosario": {
-        "trigo": {
-          "pesos": 325270,
-          "usd": 220
-        },
-        "maiz": {
-          "pesos": 269090,
-          "usd": 182
-        },
-        "girasol": {
-          "pesos": null,
-          "usd": null
-        },
-        "soja": {
-          "pesos": 505500,
-          "usd": 341.9
-        }
-      },
-      "bahiaBlanca": {
-        "trigo": {
-          "pesos": null,
-          "usd": null
-        },
-        "maiz": {
-          "pesos": null,
-          "usd": 190
-        },
-        "girasol": {
-          "pesos": null,
-          "usd": 420
-        },
-        "soja": {
-          "pesos": null,
-          "usd": null
-        }
-      },
-      "quequen": {
-        "trigo": {
-          "pesos": null,
-          "usd": null
-        },
-        "maiz": {
-          "pesos": null,
-          "usd": 190
-        },
-        "girasol": {
-          "pesos": null,
-          "usd": 420
-        },
-        "soja": {
-          "pesos": null,
-          "usd": null
-        }
-      },
-      "darsena": {
-        "trigo": {
-          "pesos": null,
-          "usd": null
-        },
-        "maiz": {
-          "pesos": null,
-          "usd": null
-        },
-        "girasol": {
-          "pesos": null,
-          "usd": null
-        },
-        "soja": {
-          "pesos": null,
-          "usd": null
-        }
-      }
-    }
-  },
-  {
     "fecha": "2026-08-18",
     "precios": {
       "rosario": {
@@ -7158,6 +7081,83 @@
         "soja": {
           "pesos": 588000,
           "usd": 362.96
+        }
+      },
+      "bahiaBlanca": {
+        "trigo": {
+          "pesos": null,
+          "usd": null
+        },
+        "maiz": {
+          "pesos": null,
+          "usd": null
+        },
+        "girasol": {
+          "pesos": null,
+          "usd": null
+        },
+        "soja": {
+          "pesos": null,
+          "usd": null
+        }
+      },
+      "quequen": {
+        "trigo": {
+          "pesos": null,
+          "usd": null
+        },
+        "maiz": {
+          "pesos": null,
+          "usd": null
+        },
+        "girasol": {
+          "pesos": null,
+          "usd": null
+        },
+        "soja": {
+          "pesos": null,
+          "usd": null
+        }
+      },
+      "darsena": {
+        "trigo": {
+          "pesos": null,
+          "usd": null
+        },
+        "maiz": {
+          "pesos": null,
+          "usd": null
+        },
+        "girasol": {
+          "pesos": null,
+          "usd": null
+        },
+        "soja": {
+          "pesos": null,
+          "usd": null
+        }
+      }
+    }
+  },
+  {
+    "fecha": "2026-12-30",
+    "precios": {
+      "rosario": {
+        "trigo": {
+          "pesos": 335550,
+          "usd": 207
+        },
+        "maiz": {
+          "pesos": 289350,
+          "usd": 178.5
+        },
+        "girasol": {
+          "pesos": 632190,
+          "usd": 390
+        },
+        "soja": {
+          "pesos": 587000,
+          "usd": 362.12
         }
       },
       "bahiaBlanca": {
